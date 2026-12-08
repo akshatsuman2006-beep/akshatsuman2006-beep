@@ -16,15 +16,12 @@ A Soft Actor-Critic navigation controller for a skid-steer robot with a 360° Li
 
 `Python` `PyTorch` `Stable-Baselines3` `Gymnasium` `ROS 2` `Gazebo`
 
-### 🪪 [hh-goa-party-id](https://github.com/akshatsuman2006-beep/hh-goa-party-id) · [live](https://hh-goa-party-id.vercel.app)
-Builder ID badge generator for HH Goa 2026. Upload a photo (iPhone HEIC works too), add your name
-and stack, then download a PNG or share to 𝕏. Everything runs in the browser.
+### ⚖️ CAWTS: Court Attendance & Witness Tracking System *(private repo)*
+A full-stack system for tracking cases, court sessions, summons, witness attendance, testimony and
+expense claims. It has a React + shadcn/ui web app, a NestJS + Prisma + PostgreSQL API with JWT
+auth, and a Next.js live queue display for the courtroom.
 
-`JavaScript` `Canvas API` `Vercel`
-
-### ⚖️ CAWTS: Court Attendance & Witness Tracking System *(private)*
-A full-stack system: a React + shadcn/ui tracking app, a NestJS + Prisma + PostgreSQL API
-and a Next.js courtroom live-queue display.
+`TypeScript` `React` `NestJS` `Prisma` `PostgreSQL` `Next.js`
 
 ## Tech I use
 
