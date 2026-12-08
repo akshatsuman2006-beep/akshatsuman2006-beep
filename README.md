@@ -23,7 +23,7 @@ and stack, then download a PNG or share to 𝕏. Everything runs in the browser.
 `JavaScript` `Canvas API` `Vercel`
 
 ### ⚖️ CAWTS: Court Attendance & Witness Tracking System *(private)*
-A hackathon project with a React + shadcn/ui tracking app, a NestJS + Prisma + PostgreSQL API
+A full-stack system: a React + shadcn/ui tracking app, a NestJS + Prisma + PostgreSQL API
 and a Next.js courtroom live-queue display.
 
 ## Tech I use
